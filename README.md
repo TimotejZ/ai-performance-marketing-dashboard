@@ -12,7 +12,7 @@ All campaign numbers, charts, and AI recommendations are **fictional**. They are
 - Spend vs revenue line chart and ROAS bar chart (Recharts)
 - Filterable campaign table with pause / scale / details
 - AI insight cards you can apply or dismiss
-- Profile: Timotej Zaevski · UA Lead
+- Demo user profile
 
 ## Stack
 

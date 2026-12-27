@@ -63,9 +63,9 @@ type Insight = {
 };
 
 const USER = {
-  name: "Timotej Zaevski",
-  role: "UA Lead · Glow Sculpt",
-  initials: "TZ",
+  name: "Demo user",
+  role: "Glow Sculpt",
+  initials: "DU",
 };
 
 const INITIAL_CAMPAIGNS: Campaign[] = [
